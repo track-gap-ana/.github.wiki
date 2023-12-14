@@ -1,7 +1,7 @@
-# Please format the slide names as <date>_<name>_<meeting>.pdf
+Please format the slide names as <date>_<name>_<meeting>.pdf
 
-## Axel
+# Axel
 
-## Victoria
+# Victoria
 
-## Carlos
+# Carlos
