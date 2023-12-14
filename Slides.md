@@ -8,3 +8,6 @@ Oct 2023, Collaboration meeting
 # Victoria
 
 # Carlos
+
+# Misc
+[IceCube TDAQ](https://user-web.icecube.wisc.edu/~jkelley/talks/vlvnt13_kelley_daq.pdf)
